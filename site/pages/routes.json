@@ -1,4 +1,16 @@
 {
+  "products/match-a-mai/index.html": {
+    "title": "Match-a-Mai! · 燒賣消！ — Covan Labs",
+    "description": "Meet the four Siu Mai in a match-3 game for iPhone. Fill orders, load trains and pair special tiles across 100 stages. Play offline in English or Traditional Chinese."
+  },
+  "products/match-a-mai/support/index.html": {
+    "title": "Match-a-Mai! FAQ & Support · 燒賣消！常見問題 — Covan Labs",
+    "description": "How to play Match-a-Mai!, fill orders, recover hearts and use optional videos. Get help with saved progress and settings in English or Traditional Chinese."
+  },
+  "products/match-a-mai/privacy/index.html": {
+    "title": "Match-a-Mai! Privacy Policy · 燒賣消！私隱政策 — Covan Labs",
+    "description": "How Match-a-Mai! saves progress, handles optional diagnostics and rewarded ads, and lets you manage your privacy choices on iPhone."
+  },
   "products/bone-sweet-bone/index.html": {
     "title": "Bone Sweet Bone — Covan Labs",
     "description": "A cozy defense game for kind necromancers. Gather skeletal companions and defend your estate across four story chapters."
