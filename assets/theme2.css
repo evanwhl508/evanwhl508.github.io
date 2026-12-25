@@ -244,10 +244,10 @@ nav a { display: inline-flex; align-items: center; justify-content: center; min-
 
 /* Product overview and support */
 @media (min-width: 768px) {
-  .upcoming-game { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--space-8); }
-  .upcoming-game .card-top { flex-direction: column; margin: 0; }
-  .upcoming-game .product-subtitle { margin-bottom: var(--space-2); }
-  .upcoming-game .product-links { flex-direction: column; gap: 0; margin: 0; padding: 0; }
+  .card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--space-8); }
+  .card-wide .card-top { flex-direction: column; margin: 0; }
+  .card-wide .product-subtitle { margin-bottom: var(--space-2); }
+  .card-wide .product-links { flex-direction: column; gap: 0; margin: 0; padding: 0; }
 }
 .product-faq details + p { margin-top: var(--space-6); }
 .game-preview { display: grid; align-items: center; gap: var(--space-8); }

@@ -38,3 +38,7 @@ The owner chose to retain `page.clearcanvas.app` for the first release because `
 ## Release PR authorization — 24 October 2026
 
 The owner authorized pushing an isolated release branch and creating a PR for manual merge during 29 October 2026, 15:15–16:30 HKT (07:15–08:30 UTC). This supersedes the earlier hold on all pushes only for the release branch/PR. It does not authorize merging, pushing to `main`, auto-merge or an immediate deployment. See `release-2026-10-29.md`.
+
+## Celestia listing
+
+The product overview keeps all seven existing products and adds Celestia as the eighth, beyond the suggested six. The first and last cards share the existing full-width layout on tablets and desktops so the six cards between them fill two rows. On mobile all eight stack in the same order.
